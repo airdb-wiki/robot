@@ -1,267 +1,127 @@
 {
-  "title": "Airdb Gateway",
-  "description": "AGW 在 DNS、四层与七层负载均衡、WAF 等基础网关能力之上，重点介绍 Agent Gateway 的模型路由、MCP 工具调用、委托授权与审计设计。",
-  "base": "/agw/",
-  "github": "https://github.com/airdb-wiki/agw",
+  "title": "Airdb® -  Robotics",
+  "description": "Airdb 具身智能与机器人。通过八种机器人概念图与任务案例，探索农业、工业、运输、水下巡检和航天等领域的人机协作。",
+  "base": "/robot/",
+  "github": "https://github.com/airdb-wiki/robot",
   "lang": "zh-CN",
   "localeLabel": "简体中文",
   "docsDir": "docs",
   "sidebar": [
     {
-      "label": "AGW 总览",
+      "label": "Airdb Robotics 总览",
       "link": "/"
     },
     {
-      "label": "Agent Gateway",
+      "label": "入门与选型",
       "collapsed": false,
       "items": [
         {
-          "label": "一次任务的请求路径",
-          "slug": "agent"
+          "label": "从一次任务理解具身智能",
+          "slug": "start/overview"
         },
         {
-          "label": "基于 agentgateway 的接入设计",
-          "slug": "agent/integration"
-        },
-        {
-          "label": "模型路由、预算与流式响应",
-          "slug": "agent/models"
-        },
-        {
-          "label": "MCP 工具发现与调用",
-          "slug": "agent/tools"
-        },
-        {
-          "label": "委托、授权与人工确认",
-          "slug": "agent/policy"
-        },
-        {
-          "label": "跨 Agent 委托与 A2A",
-          "slug": "agent/delegation"
-        },
-        {
-          "label": "实战：查工单、写草稿、确认发送",
-          "slug": "agent/walkthrough"
-        },
-        {
-          "label": "审计、指标与上线验收",
-          "slug": "agent/verification"
+          "label": "机器人图鉴与硬件选型",
+          "slug": "start/selection"
         }
       ]
     },
     {
-      "label": "基础网关",
-      "collapsed": true,
+      "label": "硬件形态",
+      "collapsed": false,
       "items": [
         {
-          "label": "请求路径与网关分层",
-          "slug": "gateway"
+          "label": "机械臂",
+          "slug": "hardware/arm"
         },
         {
-          "label": "DNS 与入口选择",
-          "slug": "dns"
+          "label": "无人车",
+          "slug": "hardware/vehicle"
         },
         {
-          "label": "CoreDNS",
-          "slug": "dns/coredns"
+          "label": "人形机器人",
+          "slug": "hardware/humanoid"
         },
         {
-          "label": "DNS over HTTPS",
-          "slug": "dns/doh"
+          "label": "机器狗（四足机器人）",
+          "slug": "hardware/quadruped"
         },
         {
-          "label": "四层负载均衡（NLB）",
-          "slug": "nlb"
+          "label": "农业巡田无人机",
+          "slug": "hardware/drone"
         },
         {
-          "label": "七层路由与负载均衡（ALB）",
-          "slug": "alb"
+          "label": "水下巡检机器人",
+          "slug": "hardware/rov"
+        },
+        {
+          "label": "履带式巡检车",
+          "slug": "hardware/crawler"
+        },
+        {
+          "label": "舱内自由飞行机器人",
+          "slug": "hardware/freeflyer"
         }
       ]
     },
     {
-      "label": "代理与证书",
-      "collapsed": true,
+      "label": "行业应用",
+      "collapsed": false,
       "items": [
         {
-          "label": "Nginx",
-          "slug": "alb/nginx"
+          "label": "农业 · 温室与分拣",
+          "slug": "domains/agriculture"
         },
         {
-          "label": "Caddy",
-          "slug": "alb/caddy"
+          "label": "工业 · 换型与巡检",
+          "slug": "domains/industry"
         },
         {
-          "label": "BFE",
-          "slug": "alb/bfe"
+          "label": "运输 · 配送与交接",
+          "slug": "domains/transport"
         },
         {
-          "label": "TLS 与证书",
-          "slug": "alb/ssl"
-        },
-        {
-          "label": "Certbot",
-          "slug": "alb/certbot"
-        },
-        {
-          "label": "Lego",
-          "slug": "alb/lego"
+          "label": "航天 · 地面验证与舱内盘点",
+          "slug": "domains/space"
         }
       ]
     },
     {
-      "label": "流量治理与容灾",
+      "label": "系统设计",
       "collapsed": true,
       "items": [
         {
-          "label": "请求限流与任务预算",
-          "slug": "alb/rate-limit"
+          "label": "系统分层与职责",
+          "slug": "engineering/architecture"
         },
         {
-          "label": "熔断与恢复",
-          "slug": "alb/circuit-break"
+          "label": "感知、坐标与时间",
+          "slug": "engineering/perception"
         },
         {
-          "label": "降级与人工接管",
-          "slug": "alb/downgrade"
+          "label": "任务契约与状态",
+          "slug": "engineering/tasks"
         },
         {
-          "label": "稳定性与恢复演练",
-          "slug": "advanced"
+          "label": "仿真与回放",
+          "slug": "engineering/simulation"
         },
         {
-          "label": "容灾方案",
-          "slug": "advanced/dr"
+          "label": "现场边界与人工接管",
+          "slug": "engineering/oversight"
         }
       ]
     },
     {
-      "label": "流量录制与回放",
+      "label": "实践与验收",
       "collapsed": true,
       "items": [
         {
-          "label": "流量录制",
-          "slug": "alb/traffic-replay"
+          "label": "温室到包装站的协作演练",
+          "slug": "practice/greenhouse"
         },
         {
-          "label": "回放概览",
-          "slug": "advanced/replay"
-        },
-        {
-          "label": "HTTP 流量",
-          "slug": "advanced/replay/http"
-        },
-        {
-          "label": "TCP 流量",
-          "slug": "advanced/replay/tcp"
-        },
-        {
-          "label": "UDP 流量",
-          "slug": "advanced/replay/udp"
-        },
-        {
-          "label": "移动端流量",
-          "slug": "advanced/replay/mobile"
-        }
-      ]
-    },
-    {
-      "label": "WAF 与访问策略",
-      "collapsed": true,
-      "items": [
-        {
-          "label": "WAF 与请求决策",
-          "slug": "security"
-        },
-        {
-          "label": "策略设计",
-          "slug": "security/strategy"
-        },
-        {
-          "label": "指标字段",
-          "slug": "security/fields"
-        },
-        {
-          "label": "CC 防护",
-          "slug": "security/anti-cc"
-        },
-        {
-          "label": "爬虫管理",
-          "slug": "security/anti-crawler"
-        },
-        {
-          "label": "合规爬虫",
-          "slug": "security/bot/good-bot"
-        },
-        {
-          "label": "异常爬虫",
-          "slug": "security/bot/bad-bot"
-        },
-        {
-          "label": "用户行为安全",
-          "slug": "security/ids"
-        },
-        {
-          "label": "代理识别",
-          "slug": "security/ids/indentify-proxy"
-        },
-        {
-          "label": "安全团队协作",
-          "slug": "security/cybersecurity"
-        },
-        {
-          "label": "零日漏洞",
-          "slug": "security/0day"
-        },
-        {
-          "label": "Base64 相关记录",
-          "slug": "security/exec_base64"
-        }
-      ]
-    },
-    {
-      "label": "HTTP 与连接特征",
-      "collapsed": true,
-      "items": [
-        {
-          "label": "IP 地址",
-          "slug": "security/http/ip"
-        },
-        {
-          "label": "User-Agent",
-          "slug": "security/http/user-agent"
-        },
-        {
-          "label": "通用请求头",
-          "slug": "security/http/general-header"
-        },
-        {
-          "label": "自定义请求头",
-          "slug": "security/http/custom-header"
-        },
-        {
-          "label": "TCP 指纹",
-          "slug": "security/fp/tcp-fingerprint"
-        },
-        {
-          "label": "HTTP/2 指纹",
-          "slug": "security/fp/http2-fingerprint"
-        },
-        {
-          "label": "TLS 指纹",
-          "slug": "security/fp/tls-fingerprint"
-        },
-        {
-          "label": "TLS 版本",
-          "slug": "security/fp/tls-version"
-        },
-        {
-          "label": "TLS 密码套件",
-          "slug": "security/fp/tls-ciphersuite"
-        },
-        {
-          "label": "TLS 扩展",
-          "slug": "security/fp/tls-extension"
+          "label": "试点验收与复盘模板",
+          "slug": "practice/review"
         }
       ]
     }
