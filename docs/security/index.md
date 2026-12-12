@@ -1,6 +1,12 @@
-# WAF
+# WAF 与请求决策
 
-![](/images/security-gateway.drawio.png)
+基础防护与业务授权解决不同的问题。WAF 可以依据请求特征决定是否放行、阻断或记录。请求通过这一层之后，工具仍需核对调用者和目标资源。
+
+例如，客服可以阅读 T-1042，但不能直接把内部备注发给客户。HTTP 结构合法也不能证明这次发送已获得同意。具体判断见[委托与人工确认](../agent/policy.md)。
+
+## 原有安全网关资料
+
+![原有安全网关架构图](../assets/security-gateway.drawio.png)
 
 [https://app.diagrams.net/#Hairdb/drawio/main/network/security-gateway.drawio](https://app.diagrams.net/#Hairdb%2Fdrawio%2Fmain%2Fnetwork%2Fsecurity-gateway.drawio)
 
@@ -48,4 +54,3 @@ IP维度: IP 属性是否为DCH，PROXY,  有无跨区域访问, 请求频次，
 指纹维度:
 
 user_agent维度:
-

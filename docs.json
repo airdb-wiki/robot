@@ -1,0 +1,269 @@
+{
+  "title": "Airdb Gateway",
+  "description": "AGW 在 DNS、四层与七层负载均衡、WAF 等基础网关能力之上，重点介绍 Agent Gateway 的模型路由、MCP 工具调用、委托授权与审计设计。",
+  "base": "/agw/",
+  "github": "https://github.com/airdb-wiki/agw",
+  "lang": "zh-CN",
+  "localeLabel": "简体中文",
+  "docsDir": "docs",
+  "sidebar": [
+    {
+      "label": "AGW 总览",
+      "link": "/"
+    },
+    {
+      "label": "Agent Gateway",
+      "collapsed": false,
+      "items": [
+        {
+          "label": "一次任务的请求路径",
+          "slug": "agent"
+        },
+        {
+          "label": "基于 agentgateway 的接入设计",
+          "slug": "agent/integration"
+        },
+        {
+          "label": "模型路由、预算与流式响应",
+          "slug": "agent/models"
+        },
+        {
+          "label": "MCP 工具发现与调用",
+          "slug": "agent/tools"
+        },
+        {
+          "label": "委托、授权与人工确认",
+          "slug": "agent/policy"
+        },
+        {
+          "label": "跨 Agent 委托与 A2A",
+          "slug": "agent/delegation"
+        },
+        {
+          "label": "实战：查工单、写草稿、确认发送",
+          "slug": "agent/walkthrough"
+        },
+        {
+          "label": "审计、指标与上线验收",
+          "slug": "agent/verification"
+        }
+      ]
+    },
+    {
+      "label": "基础网关",
+      "collapsed": true,
+      "items": [
+        {
+          "label": "请求路径与网关分层",
+          "slug": "gateway"
+        },
+        {
+          "label": "DNS 与入口选择",
+          "slug": "dns"
+        },
+        {
+          "label": "CoreDNS",
+          "slug": "dns/coredns"
+        },
+        {
+          "label": "DNS over HTTPS",
+          "slug": "dns/doh"
+        },
+        {
+          "label": "四层负载均衡（NLB）",
+          "slug": "nlb"
+        },
+        {
+          "label": "七层路由与负载均衡（ALB）",
+          "slug": "alb"
+        }
+      ]
+    },
+    {
+      "label": "代理与证书",
+      "collapsed": true,
+      "items": [
+        {
+          "label": "Nginx",
+          "slug": "alb/nginx"
+        },
+        {
+          "label": "Caddy",
+          "slug": "alb/caddy"
+        },
+        {
+          "label": "BFE",
+          "slug": "alb/bfe"
+        },
+        {
+          "label": "TLS 与证书",
+          "slug": "alb/ssl"
+        },
+        {
+          "label": "Certbot",
+          "slug": "alb/certbot"
+        },
+        {
+          "label": "Lego",
+          "slug": "alb/lego"
+        }
+      ]
+    },
+    {
+      "label": "流量治理与容灾",
+      "collapsed": true,
+      "items": [
+        {
+          "label": "请求限流与任务预算",
+          "slug": "alb/rate-limit"
+        },
+        {
+          "label": "熔断与恢复",
+          "slug": "alb/circuit-break"
+        },
+        {
+          "label": "降级与人工接管",
+          "slug": "alb/downgrade"
+        },
+        {
+          "label": "稳定性与恢复演练",
+          "slug": "advanced"
+        },
+        {
+          "label": "容灾方案",
+          "slug": "advanced/dr"
+        }
+      ]
+    },
+    {
+      "label": "流量录制与回放",
+      "collapsed": true,
+      "items": [
+        {
+          "label": "流量录制",
+          "slug": "alb/traffic-replay"
+        },
+        {
+          "label": "回放概览",
+          "slug": "advanced/replay"
+        },
+        {
+          "label": "HTTP 流量",
+          "slug": "advanced/replay/http"
+        },
+        {
+          "label": "TCP 流量",
+          "slug": "advanced/replay/tcp"
+        },
+        {
+          "label": "UDP 流量",
+          "slug": "advanced/replay/udp"
+        },
+        {
+          "label": "移动端流量",
+          "slug": "advanced/replay/mobile"
+        }
+      ]
+    },
+    {
+      "label": "WAF 与访问策略",
+      "collapsed": true,
+      "items": [
+        {
+          "label": "WAF 与请求决策",
+          "slug": "security"
+        },
+        {
+          "label": "策略设计",
+          "slug": "security/strategy"
+        },
+        {
+          "label": "指标字段",
+          "slug": "security/fields"
+        },
+        {
+          "label": "CC 防护",
+          "slug": "security/anti-cc"
+        },
+        {
+          "label": "爬虫管理",
+          "slug": "security/anti-crawler"
+        },
+        {
+          "label": "合规爬虫",
+          "slug": "security/bot/good-bot"
+        },
+        {
+          "label": "异常爬虫",
+          "slug": "security/bot/bad-bot"
+        },
+        {
+          "label": "用户行为安全",
+          "slug": "security/ids"
+        },
+        {
+          "label": "代理识别",
+          "slug": "security/ids/indentify-proxy"
+        },
+        {
+          "label": "安全团队协作",
+          "slug": "security/cybersecurity"
+        },
+        {
+          "label": "零日漏洞",
+          "slug": "security/0day"
+        },
+        {
+          "label": "Base64 相关记录",
+          "slug": "security/exec_base64"
+        }
+      ]
+    },
+    {
+      "label": "HTTP 与连接特征",
+      "collapsed": true,
+      "items": [
+        {
+          "label": "IP 地址",
+          "slug": "security/http/ip"
+        },
+        {
+          "label": "User-Agent",
+          "slug": "security/http/user-agent"
+        },
+        {
+          "label": "通用请求头",
+          "slug": "security/http/general-header"
+        },
+        {
+          "label": "自定义请求头",
+          "slug": "security/http/custom-header"
+        },
+        {
+          "label": "TCP 指纹",
+          "slug": "security/fp/tcp-fingerprint"
+        },
+        {
+          "label": "HTTP/2 指纹",
+          "slug": "security/fp/http2-fingerprint"
+        },
+        {
+          "label": "TLS 指纹",
+          "slug": "security/fp/tls-fingerprint"
+        },
+        {
+          "label": "TLS 版本",
+          "slug": "security/fp/tls-version"
+        },
+        {
+          "label": "TLS 密码套件",
+          "slug": "security/fp/tls-ciphersuite"
+        },
+        {
+          "label": "TLS 扩展",
+          "slug": "security/fp/tls-extension"
+        }
+      ]
+    }
+  ]
+}
